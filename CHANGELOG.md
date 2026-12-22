@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.4](https://github.com/compliance-framework/plugin-aws-secretsmanager-policies/compare/v0.1.3...v0.1.4) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump opa to v1.23.0 ([#16](https://github.com/compliance-framework/plugin-aws-secretsmanager-policies/issues/16)) ([c803d5a](https://github.com/compliance-framework/plugin-aws-secretsmanager-policies/commit/c803d5aaf46d7202946ecc3f38613ea18c44767b))
+
 ## [0.1.3](https://github.com/compliance-framework/plugin-aws-secretsmanager-policies/compare/v0.1.2...v0.1.3) (2026-12-02)
 
 
